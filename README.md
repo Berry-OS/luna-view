@@ -2,6 +2,26 @@
 
 `luna-ui.h` を使った、gpicview風の軽量画像ビューアです。macOS風のフレームレスUI、半透明ツールバー、背景ぼかし、画像のスムーズな拡大縮小を備えています。
 
+## スクリーンショット
+
+<p align="center">
+  <img src="docs/screenshots/luna-view-dark.webp" alt="Luna View standard dark UI" width="900">
+</p>
+<p align="center"><em>標準のダークUI — 画像表示、ズーム、回転、ナビゲーションを一画面に集約。</em></p>
+
+<table>
+<tr>
+<td width="50%"><img src="docs/screenshots/luna-view-light-skin.webp" alt="Luna View with light screenshot skin"></td>
+<td width="50%"><img src="docs/screenshots/luna-view-warm-skin.webp" alt="Luna View with warm screenshot skin"></td>
+</tr>
+<tr>
+<td align="center"><em>Light skin</em></td>
+<td align="center"><em>Warm skin</em></td>
+</tr>
+</table>
+
+> スクリーンショットは実際の `luna-view.c` を描画して取得しています。Light / Warm は撮影用CSSスキンの例です。GLFW開発パッケージがない環境向けの撮影用最小互換層は `tools/screenshot/` にあります。
+
 ## 主な機能
 
 - 画像またはフォルダーをコマンドラインから開く
