@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Luna View
+GenericName=Image Viewer
+Comment=View images with a lightweight Luna UI interface
+Exec=luna-view %F
+TryExec=luna-view
+Icon=image-viewer
+Terminal=false
+Categories=Graphics;Viewer;
+MimeType=image/png;image/jpeg;image/bmp;image/gif;image/x-tga;image/x-portable-pixmap;image/x-portable-graymap;image/x-portable-anymap;
+StartupNotify=true
